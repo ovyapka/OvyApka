@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16
+    container_name: hotel_academy_db
+    environment:
+      POSTGRES_DB: hotel_academy
+      POSTGRES_USER: hotel_academy
+      POSTGRES_PASSWORD: hotel_academy
+    ports:
+      - "5432:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+
+volumes:
+  db_data:
